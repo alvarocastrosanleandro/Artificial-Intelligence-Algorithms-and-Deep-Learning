@@ -1,0 +1,7 @@
+# 1. Archivos temporales y caché de Python (Basura autogenerada)
+__pycache__/
+*.pyc
+
+# 2. Copias de seguridad automáticas de Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
